@@ -40,6 +40,26 @@ const skills = [
 
 const projects = [
   {
+    name: "Video-to-PDF: Computer Vision-Based Document Reconstruction",
+    image: "/images/video-pdf.png",
+    description: [
+      "Built a computer vision pipeline that reconstructs high-quality PDF documents from videos by extracting and selecting optimal frames",
+      "Implemented ORB feature detection, optical flow, homography estimation, and RANSAC-based perspective correction to identify and align document frames",
+      "Applied image deblurring, shadow removal, CLAHE, and multi-frame fusion to improve document clarity and generate standardized A4 PDF outputs"
+    ],
+    github: "https://github.com/Krish2005tech/CV_Project"
+  },
+    {
+    name: "TenderWorks: AI-Powered Government Works Estimation Platform",
+    image: "/images/tendorworks.png",
+    description: [
+      "Developed an end-to-end government works estimation platform that transforms project briefs into concept drawings, quantity calculations, and evidence-backed Bills of Quantities (BOQs)",
+      "Engineered persistent multi-stage AI workflows using LangGraph, FastAPI, and deterministic geometry and calculation engines for reliable estimation and verification",
+      "Integrated document ingestion and NVIDIA-powered RAG with hybrid retrieval and reranking to ground estimates in source documents, alongside PDF, XLSX, DOCX, and CAD exports"
+    ],
+    github: "https://github.com/Krish2005tech/TendorWorks"
+  },
+  {
     name: "VoidShare: Encrypted Decentralized P2P File Sharing System",
     image: "/images/voidshare.jpg",
     description: [
@@ -69,6 +89,16 @@ const projects = [
   //   ],
   //   github: "https://github.com/krish2005tech"
   // },
+    {
+    name: "BAI RAG: AI-Powered Academic Information Assistant",
+    image: "/images/rag-bai.jpg",
+    description: [
+      "Developed a Retrieval-Augmented Generation (RAG) application to make institutional academic information accessible through natural-language queries",
+      "Implemented document-based knowledge retrieval and LLM-powered response generation to provide context-aware answers grounded in institutional information",
+      "Built a web-based interface to simplify information discovery and improve access to academic resources for students"
+    ],
+    github: "https://github.com/Krish2005tech/Rag_for_BAI"
+  },
   {
     name: "Ignus’25 Web Development",
     image: "/images/ignus.jpg",
