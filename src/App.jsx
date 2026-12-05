@@ -124,13 +124,25 @@ const certificates = [
 
 const positions = [
   { title: "Contingent Leader - Inter IIT Tech Meet 15.0", period: "2026 - Present" },
-  {title:"Festival Cheif - Ignus 2027",period:"2026 - Present"},
+  {title:"Festival Chief - Ignus 2027",period:"2026 - Present"},
   { title: "Vice President - Board of Academic Interaction, IITJ", period: "2025 - 2026" },
   {title:"Core Member - DevLub Labs, IIT Jodhpur", period: "2024 - 2026"},
-  {title:"Festival Cheif - Varchas 2025",period:"2025"},
+  {title:"Festival Chief - Varchas 2025",period:"2025"},
   { title: "Support Team Member - Placement & Training Cell, IIT Jodhpur", period: "2024 - 2025" },
   { title: "Assistant Head - Web Development, IGNUS’25", period: "2024 - 2025" },
   { title: "Assistant Head - Events, Sandstone Summit 4.0", period: "2024" }
+];
+
+const experiences = [
+  {
+    company: "Google",
+    role: "Software Engineering Intern",
+    location: "Bangalore, India",
+    period: "May 2026 - July 2026",
+    logo: "https://www.gstatic.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png",
+    description: "During my summer 2026 internship on the Google Home team, I worked on cross-platform reliability features for the Android and iOS apps using C++, Kotlin, Swift, Jetpack Compose, SwiftUI, and Protocol Buffers. I built features around 30-day rolling metrics and partner caching that improved the accuracy of service status shown to users across 5M+ active devices. I also designed client-side telemetry pipelines that track real-time latency and availability SLOs across 3+ core user flows, which helped in cutting down critical debugging time. The internship taught me how to ship reliable code at scale, work across mobile platforms, and use data to find and fix problems quickly.",
+    tools: ["C++", "Kotlin", "Swift", "Jetpack Compose", "SwiftUI", "Protocol Buffers"]
+  }
 ];
 
 const courses = [
@@ -230,6 +242,7 @@ const borderClass = darkMode ? 'border-gray-700' : 'border-[#E5E1D9]';
 const expandedPanelClass = darkMode
   ? 'border-gray-700 bg-gray-750'
   : 'border-[#E5E1D9] bg-[#F0EDE7]';
+const revBgClass = darkMode ? 'border-[#F5F3EF]' : 'border-gray-900';
 
 
   return (
@@ -339,6 +352,47 @@ const expandedPanelClass = darkMode
             ))}
           </div>
         </section>
+
+        {/* Experience Section */}
+        <section className="mb-16">
+          <h2 className="text-3xl font-bold mb-6">Experience</h2>
+          <div className="space-y-6">
+            {experiences.map((experience, idx) => (
+              <div key={idx} className={`${cardClass} rounded-lg shadow-lg p-6`}>
+                <div className="flex flex-col md:flex-row gap-6">
+                  <div className="flex items-start justify-center md:w-32">
+                    <img
+                      src={experience.logo}
+                      alt={`${experience.company} logo`}
+                      className="max-w-full h-auto object-contain"
+                    />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-2">
+                      <div>
+                        <h3 className="text-2xl font-bold">{experience.role}</h3>
+                        <p className="text-lg font-semibold">{experience.company}</p>
+                      </div>
+                      <span className={mutedTextClass}>{experience.period}</span>
+                    </div>
+                    <p className={`${mutedTextClass} mb-4`}>{experience.location}</p>
+                    <p className={`${secondaryTextClass} leading-relaxed mb-4`}>
+                      {experience.description}
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      {experience.tools.map((tool) => (
+                          <span key={tool} className={`px-3 py-1 rounded-full border ${revBgClass} ${hoverClass} text-sm`}>
+                          {tool}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Education Section */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">Education</h2>
