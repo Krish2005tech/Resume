@@ -8,13 +8,13 @@ export default function Portfolio() {
   // Sample data - Replace with your actual information
   const personalInfo = {
     name: "Krish Teckchandani",
-    title: "B.Tech Computer Science Student at IIT Jodhpur",
+    title: "B.Tech. Computer Science Student at IIT Jodhpur",
     email: "krish2005tech@gmail.com",
     phone: "+91 9667164576",
     location: "Delhi, India",
     linkedin: "https://linkedin.com/in/krish-teckchandani",
     github: "https://github.com/krish2005tech",
-   about: "Software developer with strong foundations in computer science and hands-on experience in building secure, scalable systems. Skilled across full-stack development, machine learning pipelines, and cloud-native engineering. Passionate about solving complex problems, optimizing performance, and applying software engineering best practices."
+    about: "Software Developer with strong foundations in Computer Science and hands-on experience building secure, scalable systems. Experienced in full-stack development, AI-powered applications, Retrieval-Augmented Generation (RAG) pipelines, and cloud-native engineering. Passionate about solving complex problems, optimizing system performance, and leveraging modern technologies and software engineering best practices to build impactful solutions."
   };
 
 //  const skills = [
@@ -35,7 +35,7 @@ const skills = [
   // Cloud
   "AWS", "Google Cloud Platform",
   // ML / CV
-  "TensorFlow", "PyTorch", "Pandas", "NumPy", "OpenCV", "Computer Vision",
+  "TensorFlow", "PyTorch", "Pandas", "NumPy", "OpenCV", "Computer Vision","RAG Pipelines", "LLMs", "NLP", "Deep Learning", "Pattern Recognition","Agent-based Systems", "Reinforcement Learning"
 ];
 
 const projects = [
@@ -93,8 +93,10 @@ const certificates = [
 ];
 
 const positions = [
-  { title: "Vice President - Board of Academic Interaction, IITJ", period: "2025 - Present" },
-  {title:"Core Member - DevLub Labs, IIT Jodhpur", period: "2024 - Present"},
+  { title: "Contingent Leader - Inter IIT Tech Meet 15.0", period: "2026 - Present" },
+  {title:"Festival Cheif - Ignus 2027",period:"2026 - Present"},
+  { title: "Vice President - Board of Academic Interaction, IITJ", period: "2025 - 2026" },
+  {title:"Core Member - DevLub Labs, IIT Jodhpur", period: "2024 - 2026"},
   {title:"Festival Cheif - Varchas 2025",period:"2025"},
   { title: "Support Team Member - Placement & Training Cell, IIT Jodhpur", period: "2024 - 2025" },
   { title: "Assistant Head - Web Development, IGNUS’25", period: "2024 - 2025" },
@@ -116,6 +118,7 @@ const courses = [
   "Computer Architecture",
   "Principles of Programming Languages",
   "Probability, Statistics and Stochastic Processes",
+  "Quantum Cryptography and Coding",
   "Introduction to Computer Science",
   "Linear Algebra",
   "Multivariable Calculus"
@@ -127,7 +130,7 @@ const courses = [
       name: "IIT Jodhpur",
       degree: "B.Tech Computer Science",
       cgpa: "9.68",
-      year: "2023-Present",
+      year: "2023-Present(Sem 7)",
      subjects : [
   { name: "Data Structures and Algorithms", grade: "A" },
   { name: "Software Engineering", grade: "A-" },
@@ -135,14 +138,16 @@ const courses = [
   { name: "Operating Systems", grade: "A" },
   { name: "Database Management Systems", grade: "A" },
   { name: "Deep Learning", grade: "A-" },
+  { name: "Artificial Intelligence", grade: "A" },
   { name: "Cyber Security", grade: "A" },
   { name: "Computer Vision", grade: "A" },
   { name: "Computer Architecture", grade: "A" },
   { name: "Design and Analysis of Algorithms", grade: "A" },
-  { name: "Principles of Programming Languages", grade: "B" },
+  // { name: "Principles of Programming Languages", grade: "B" },
   { name: "Pattern Recognition and Machine Learning", grade: "A*" },
   { name: "Probability, Statistics and Stochastic Processes", grade: "A" },
   { name: "Introduction to Computer Science", grade: "A" },
+  { name: "Quantum Cryptography and Coding", grade: "A" },
   { name: "Linear Algebra", grade: "A" },
   { name: "Graph Theory & applications", grade: "A-" },
   { name: "Multivariable Calculus", grade: "A" }
@@ -153,7 +158,7 @@ const courses = [
   const achievements = [
   { 
     title: "Department Ranking 1st in B.Tech CSE", 
-    description: "Achieved 1st rank among 100+ students in the Computer Science department at IIT Jodhpur for top academic performance with a CGPA of 9.69."
+    description: `Secured 1st rank among 100+ students in the Computer Science department at IIT Jodhpur, with a CGPA of ${education.college.cgpa}`,
   },
   { 
     title: "10 SGPA in Second Semester", 
@@ -165,19 +170,37 @@ const courses = [
   },
   { 
     title: "JEE Advanced 2023 - All India Rank 3113", 
-    description: "Secured an impressive All India Rank of 3113 in the highly competitive JEE Advanced 2023 examination, leading to admission at IIT Jodhpur."
+    description: "Secured an All India Rank of 3113 in the highly competitive JEE Advanced 2023 examination, leading to admission at IIT Jodhpur."
   },
   { 
     title: "JEE Mains 2023 - All India Rank 3022", 
-    description: "Secured an impressive All India Rank of 3022 in the highly competitive JEE Mains 2023 examination."
+    description: "Secured an All India Rank of 3022 in the highly competitive JEE Mains 2023 examination."
   }
 ];
 
 
-  const bgClass = darkMode ? 'bg-gray-900' : 'bg-gray-100';
-  const textClass = darkMode ? 'text-gray-100' : 'text-gray-900';
-  const cardClass = darkMode ? 'bg-gray-800' : 'bg-white';
-  const hoverClass = darkMode ? 'hover:bg-gray-700' : 'hover:bg-gray-100';
+  // const bgClass = darkMode ? 'bg-gray-900' : 'bg-gray-100';
+  // const textClass = darkMode ? 'text-gray-100' : 'text-gray-900';
+  // const cardClass = darkMode ? 'bg-gray-800' : 'bg-white';
+  // const hoverClass = darkMode ? 'hover:bg-gray-700' : 'hover:bg-gray-100';
+  // const mutedTextClass = darkMode ? 'text-gray-400' : 'text-gray-600';
+  // const secondaryTextClass = darkMode ? 'text-gray-300' : 'text-gray-700';
+  // const tableHeaderClass = darkMode ? 'bg-gray-700' : 'bg-gray-100';
+  // const borderClass = darkMode ? 'border-gray-700' : 'border-gray-200';
+  // const expandedPanelClass = darkMode ? 'border-gray-700 bg-gray-750' : 'border-gray-200 bg-gray-50';
+
+const bgClass = darkMode ? 'bg-gray-900' : 'bg-[#F5F3EF]';
+const textClass = darkMode ? 'text-gray-100' : 'text-[#292824]';
+const cardClass = darkMode ? 'bg-gray-800' : 'bg-[#FDFCFA]';
+const hoverClass = darkMode ? 'hover:bg-gray-700' : 'hover:bg-[#EDEAE4]';
+const mutedTextClass = darkMode ? 'text-gray-400' : 'text-[#89857D]';
+const secondaryTextClass = darkMode ? 'text-gray-300' : 'text-[#625F58]';
+const tableHeaderClass = darkMode ? 'bg-gray-700' : 'bg-[#EDEAE4]';
+const borderClass = darkMode ? 'border-gray-700' : 'border-[#E5E1D9]';
+const expandedPanelClass = darkMode
+  ? 'border-gray-700 bg-gray-750'
+  : 'border-[#E5E1D9] bg-[#F0EDE7]';
+
 
   return (
     <div className={`min-h-screen ${bgClass} ${textClass} transition-colors duration-300`}>
@@ -187,7 +210,7 @@ const courses = [
         <div className="flex flex-col sm:flex-row justify-between items-start gap-4">
       <div className="flex-1 w-full sm:w-auto">
         <h1 className="text-2xl sm:text-4xl font-bold mb-1 sm:mb-2">{personalInfo.name}</h1>
-        <p className={`text-base sm:text-xl mb-2 sm:mb-4 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+        <p className={`text-base sm:text-xl mb-2 sm:mb-4 ${mutedTextClass}`}>
                 {personalInfo.title}
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-2 sm:gap-4 text-xs sm:text-sm">
@@ -230,7 +253,7 @@ const courses = [
         {/* About Section */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">About Me</h2>
-          <p className={`text-lg leading-relaxed ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
+          <p className={`text-lg leading-relaxed ${secondaryTextClass}`}>
             {personalInfo.about}
           </p>
         </section>
@@ -272,7 +295,7 @@ const courses = [
                       {/* <Github size={20} /> */}
                        <ExternalLink size={20} />
                     </div>
-                    <ul className={`space-y-2 ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
+                    <ul className={`space-y-2 ${secondaryTextClass}`}>
                       {project.description.map((point, i) => (
                         <li key={i} className="flex items-start">
                           <span className="mr-2">•</span>
@@ -291,7 +314,7 @@ const courses = [
           <h2 className="text-3xl font-bold mb-6">Education</h2>
           <div className={`${cardClass} rounded-lg shadow-lg overflow-hidden`}>
             <table className="w-full">
-              <thead className={`${darkMode ? 'bg-gray-700' : 'bg-gray-100'}`}>
+              <thead className={tableHeaderClass}>
                 <tr>
                   <th className="px-6 py-4 text-left">Level</th>
                   <th className="px-6 py-4 text-left">Institution/Board</th>
@@ -300,10 +323,9 @@ const courses = [
                 </tr>
               </thead>
               <tbody>
-                <tr className={`border-t ${darkMode ? 'border-gray-700' : 'border-gray-200'}`}>
+                <tr className={`border-t ${borderClass}`}>
                   <td className="px-6 py-4 font-semibold">{education.college.degree}</td>
                   <td className="px-6 py-4">{education.college.name}</td>
-                  <td className="px-6 py-4">{education.college.year}</td>
                   <td className="px-6 py-4">
                     <button
                       onClick={() => setExpandedCGPA(!expandedCGPA)}
@@ -312,14 +334,15 @@ const courses = [
                       CGPA: {education.college.cgpa} {expandedCGPA ? '▲' : '▼'}
                     </button>
                   </td>
+                  <td className="px-6 py-4">{education.college.year}</td>
                 </tr>
-                <tr className={`border-t ${darkMode ? 'border-gray-700' : 'border-gray-200'}`}>
+                <tr className={`border-t ${borderClass}`}>
                   <td className="px-6 py-4 font-semibold">Class 12th</td>
                   <td className="px-6 py-4">{education.class12.board}</td>
                   <td className="px-6 py-4">{education.class12.percentage}</td>
                   <td className="px-6 py-4">{education.class12.year}</td>
                 </tr>
-                <tr className={`border-t ${darkMode ? 'border-gray-700' : 'border-gray-200'}`}>
+                <tr className={`border-t ${borderClass}`}>
                   <td className="px-6 py-4 font-semibold">Class 10th</td>
                   <td className="px-6 py-4">{education.class10.board}</td>
                   <td className="px-6 py-4">{education.class10.percentage}</td>
@@ -328,7 +351,7 @@ const courses = [
               </tbody>
             </table>
             {expandedCGPA && (
-              <div className={`p-6 border-t ${darkMode ? 'border-gray-700 bg-gray-750' : 'border-gray-200 bg-gray-50'}`}>
+              <div className={`p-6 border-t ${expandedPanelClass}`}>
                 <h4 className="font-bold text-lg mb-4">Subject-wise Grades</h4>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {education.college.subjects.map((subject, idx) => (
@@ -389,7 +412,7 @@ const courses = [
               <div key={idx} className={`p-4 ${cardClass} rounded-lg`}>
                 <div className="flex justify-between items-center">
                   <span className="text-lg font-semibold">{pos.title}</span>
-                  <span className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+                  <span className={mutedTextClass}>
                     {pos.period}
                   </span>
                 </div>
@@ -410,7 +433,7 @@ const courses = [
                 className={`p-5 ${cardClass} rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300`}
               >
                 <h3 className="text-xl font-semibold mb-2">{achievement.title}</h3>
-                <p className={`${darkMode ? 'text-gray-300' : 'text-gray-700'} leading-relaxed`}>
+                <p className={`${secondaryTextClass} leading-relaxed`}>
                   {achievement.description}
                 </p>
               </div>
@@ -442,7 +465,7 @@ const courses = [
               <Linkedin size={24} />
             </a>
           </div>
-          <p className={darkMode ? 'text-gray-400' : 'text-gray-600'}>
+          <p className={mutedTextClass}>
             © 2024 {personalInfo.name}. All rights reserved.
           </p>
         </div>
